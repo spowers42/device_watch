@@ -1,6 +1,7 @@
-# devwatch
+# Dev
 
-Simple utility to get device paths when plugging in hardware.  
+Simple utility to get device paths when plugging in hardware.  This is mostly intended for doing hardware based development work where you want to quickly
+find the device path to use with some other tooling or to put into a configuration.
 
 ## Getting started
 
